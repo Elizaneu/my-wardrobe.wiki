@@ -1,1 +1,1 @@
-#### made by Elizaneu and Klemeshov
+#### made by [Elizaneu](https://vk.com/elizaneu) and [Klemeshov](https://vk.com/k_klemeshov)
