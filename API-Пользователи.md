@@ -67,8 +67,11 @@ Body:
 ### PUT /user/
 
 Изменить можно 4 поля LastName FirstName Email Password
+
 Для изменения какого-то поля просто введите новое значение поля в Body запроса
+
 Пример запроса: http://localhost:8000/user/
+
 Body:
 |         key    | data            |
 | -------------  | -------------   |
