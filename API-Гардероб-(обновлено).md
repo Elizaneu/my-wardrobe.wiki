@@ -6,7 +6,9 @@
 #### URI параметры:
 
 limit - количество вещей надо прислать(default = 10)
+
 offset - количество вещей которое надо пропустить(default = 0)
+
 category - категория вещей которые надо прислать(default = "")
 
 Пример запроса: http://localhost:8000/thing/?limit=2&offset=0&category=носки
