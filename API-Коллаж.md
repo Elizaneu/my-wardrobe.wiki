@@ -1,0 +1,55 @@
+# Коллаж:
+
+## Получить коллажи авторизированного пользователя
+### GET /collage/
+
+#### URI параметры:
+
+limit - количество вещей надо прислать(default = 10)<br>
+offset - количество вещей которое надо пропустить(default = 0)<br>
+style - стиль вещей которые надо прислать(default = "")<br>
+season- сезон вещей которые надо прислать(default = "")<br>
+dresscode- дресс код вещей которые надо прислать(default = "")<br>
+
+Пример запроса: http://localhost:8000/collage/?limit=2&offset=0&season=Лето
+
+Пример ответа:
+|         key    | data            |
+| -------------  | -------------   |
+|           count|4                |
+|            rows|[...]            |
+
+**Где rows - это массив из двух объектов(limit = 2) вида**
+|         key    | data            |
+| -------------  | -------------   |
+|       idCollage|12               |
+|           Style|bla              |
+|       Dresscode|bla              |
+|          Season|bla              |
+|           Photo|....             |
+|    CreationDate|2020-11-15T17:24:22.000Z|
+|           Likes|0                |
+|          UserID|25               |
+
+
+## Создать вещь авторизированного пользователя
+### POST /collage/
+
+Пример запроса: http://localhost:8000/collage/
+
+Body:
+
+|         key    | data            |  info        |
+| -------------  | -------------   |--------------|
+|           Photo|....             | |
+|           Style|bla              | |
+|       Dresscode|bla              | |
+|          Season|bla              | |
+|          Things|[34, 37]         | Массив id одежд которые входят в коллаж (Строка вида JSON.array)|
+
+Пример ответа:
+
+|         key    | data            |
+| -------------  | -------------   |
+|       isCreated|true             |
+
