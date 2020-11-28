@@ -66,3 +66,35 @@ Body:
 |         key    | data            |
 | -------------  | -------------   |
 |       isDeleted|true             |
+
+## Получить коллажи
+### GET /collage/all
+
+#### URI параметры:
+
+limit - количество вещей надо прислать(default = 10)<br>
+offset - количество вещей которое надо пропустить(default = 0)<br>
+style - стиль вещей которые надо прислать(default = "")<br>
+season - сезон вещей которые надо прислать(default = "")<br>
+dresscode - дресс код вещей которые надо прислать(default = "")<br>
+sort - Параметр по которому надо отсортировать вещи(в обратном порядке) sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
+
+Пример запроса: http://localhost:8000/collage/all/?limit=2&offset=0&sort=Likes
+
+Пример ответа:
+|         key    | data            |
+| -------------  | -------------   |
+|           count|4                |
+|            rows|[...]            |
+
+**Где rows - это массив из двух объектов(limit = 2) отсортированных по лайкам вида**
+|         key    | data            |
+| -------------  | -------------   |
+|       idCollage|12               |
+|           Style|bla              |
+|       Dresscode|bla              |
+|          Season|bla              |
+|           Photo|....             |
+|    CreationDate|2020-11-15T17:24:22.000Z|
+|           Likes|24               |
+|          UserID|25               |
