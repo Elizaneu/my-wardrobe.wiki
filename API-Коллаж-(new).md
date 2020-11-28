@@ -29,6 +29,7 @@ dresscode- дресс код вещей которые надо прислать
 |           Photo|....             |
 |    CreationDate|2020-11-15T17:24:22.000Z|
 |           Likes|0                |
+|          Things|[34, 35, 37]     |
 |          UserID|25               |
 
 
@@ -99,4 +100,5 @@ sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
 |           Photo|....             |
 |    CreationDate|2020-11-15T17:24:22.000Z|
 |           Likes|24               |
+|          Things|[34, 35, 37]     |
 |          UserID|25               |
