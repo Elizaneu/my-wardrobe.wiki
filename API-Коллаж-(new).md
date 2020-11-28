@@ -77,7 +77,9 @@ offset - количество вещей которое надо пропуст�
 style - стиль вещей которые надо прислать(default = "")<br>
 season - сезон вещей которые надо прислать(default = "")<br>
 dresscode - дресс код вещей которые надо прислать(default = "")<br>
-sort - Параметр по которому надо отсортировать вещи(в обратном порядке) sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
+
+sort - Параметр по которому надо отсортировать вещи(в обратном порядке)<br> 
+sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
 
 Пример запроса: http://localhost:8000/collage/all/?limit=2&offset=0&sort=Likes
 
