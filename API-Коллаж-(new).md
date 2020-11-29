@@ -104,3 +104,43 @@ sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
 |          isLike|true             |
 |          Things|[34, 35, 37]     |
 |          UserID|25               |
+
+
+## Лайкнуть коллаж
+### GET /like/collage/:id
+
+Где :id - id коллажа который надо лайкнуть
+
+Пример запроса: http://localhost:8000/like/collage/12
+
+Пример хорошего ответа:
+
+|         key    | data            |
+| -------------  | -------------   |
+|          isLike|true             |
+
+Пример плохого ответа:
+
+|         key    | data            |
+| -------------  | -------------   |
+|           error|already liked    |
+
+## Удалить лайк с коллажа
+### DELETE /like/collage/:id
+
+Где :id - id коллажа с которого надо удалить лайк
+
+Пример запроса: http://localhost:8000/like/collage/12
+
+Пример хорошего ответа:
+
+|         key    | data            |
+| -------------  | -------------   |
+|    isDeleteLike|true             |
+
+Пример плохого ответа:
+
+|         key    | data            |
+| -------------  | -------------   |
+|           error|already dont like|
+
