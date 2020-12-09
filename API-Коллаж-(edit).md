@@ -13,6 +13,9 @@ style - стиль вещей которые надо прислать(default =
 season- сезон вещей которые надо прислать(default = "")<br>
 dresscode- дресс код вещей которые надо прислать(default = "")<br>
 
+sort - Параметр по которому надо отсортировать вещи(в обратном порядке)<br> 
+sort = ""||Likes||Style||Dresscode||Season||CreationDate  (default = "")<br>
+
 Пример запроса: http://localhost:8000/collage/?limit=2&offset=0&season=Лето
 
 Пример ответа:
