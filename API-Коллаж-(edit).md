@@ -1,7 +1,9 @@
 # Коллаж:
 
 ## Получить коллажи авторизированного пользователя
-### GET /collage/
+### GET /collage/:category?
+
+Если :category указана фильтрация будет происходить по ней, иначе по style, season, dresscode
 
 #### URI параметры:
 
@@ -70,7 +72,9 @@ Body:
 |       isDeleted|true             |
 
 ## Получить коллажи
-### GET /collage/all
+### GET /collage/all/:category
+
+Если :category указана фильтрация будет происходить по ней, иначе по style, season, dresscode
 
 #### URI параметры:
 
